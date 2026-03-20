@@ -1,0 +1,37 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">mini-nankagochat logo</title>
+  <desc id="desc">A logo image for mini-nankagochat with the project name rendered as text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed" />
+      <stop offset="100%" stop-color="#ffedd5" />
+    </linearGradient>
+    <linearGradient id="ink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a3412" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)" />
+  <rect x="18" y="18" width="1164" height="284" rx="22" fill="#fffaf5" stroke="#fdba74" stroke-width="2" />
+
+  <g transform="translate(70 70)">
+    <circle cx="72" cy="90" r="56" fill="#fb923c" opacity="0.18" />
+    <path d="M72 18 L84 30 L72 42 L60 30 Z" fill="#c2410c" />
+    <circle cx="72" cy="90" r="48" fill="none" stroke="url(#ink)" stroke-width="10" />
+    <path d="M72 42 L72 138 M24 90 L120 90" stroke="url(#ink)" stroke-width="10" stroke-linecap="round" />
+    <path d="M38 56 L106 124 M106 56 L38 124" stroke="#ea580c" stroke-width="6" stroke-linecap="round" opacity="0.55" />
+  </g>
+
+  <g transform="translate(180 85)">
+    <text x="0" y="54" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="34" font-weight="700" fill="#9a3412" letter-spacing="3">
+      MINI PROJECT
+    </text>
+    <text x="0" y="142" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="76" font-weight="800" fill="#7c2d12">
+      mini-nankagochat
+    </text>
+    <text x="0" y="196" font-family="'Segoe UI', 'Trebuchet MS', sans-serif" font-size="28" font-weight="500" fill="#9a3412">
+      a tiny teaching version inspired by nanochat
+    </text>
+  </g>
+</svg>
